@@ -5,9 +5,9 @@
   "main": "enhanced_customer_service_bot.js",
   "type": "module",
   "scripts": {
-    "start": "node enhanced_customer_service_bot.js",
-    "start:basic": "node customer_service_bot.js",
-    "dev": "node --watch enhanced_customer_service_bot.js"
+    "start": "node init && node enhanced_customer_service_bot.js",
+    "start:basic": "node init && node customer_service_bot.js",
+    "dev": "node init && node --watch enhanced_customer_service_bot.js"
   },
   "keywords": [
     "whatsapp",
@@ -28,4 +28,4 @@
   "engines": {
     "node": ">=18.0.0"
   }
-} 
+}
